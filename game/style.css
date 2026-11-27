@@ -1,0 +1,25 @@
+/* Sunchaser Valley — page dressing: a dark room around the lit screen. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b0e13; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(1200px 700px at 50% 38%, #1a2434 0%, #0b0e13 70%);
+}
+.stage { text-align: center; padding: 18px; }
+canvas {
+  width: min(96vw, 1280px);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px #2c3542;
+  background: #7fb0dd;
+}
+.hint { color: #7e8ea3; font-size: 14px; letter-spacing: 0.04em; margin: 12px 0 0; }
+/* Screenshot mode (?shot=...): the canvas fills the window edge to edge. */
+body.shot { display: block; }
+body.shot .stage { padding: 0; }
+body.shot canvas { width: 100vw; height: 100vh; border-radius: 0; box-shadow: none; display: block; }
+body.shot .hint { display: none; }
